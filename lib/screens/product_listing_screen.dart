@@ -18,7 +18,7 @@ class ProductListingScreen extends StatefulWidget {
 
 class _ProductListingScreenState extends State<ProductListingScreen> {
   String? _selectedCategory;
-  String _sortBy = 'Popular';
+  final String _sortBy = 'Popular';
   String _searchQuery = '';
   final _searchCtrl = TextEditingController();
 
@@ -72,9 +72,9 @@ class _ProductListingScreenState extends State<ProductListingScreen> {
               controller: _searchCtrl,
               onChanged: (v) => setState(() => _searchQuery = v),
               style: AppTextStyles.bodyLarge,
-              decoration: InputDecoration(
+              decoration: const InputDecoration(
                 hintText: 'Search for luxury...',
-                prefixIcon: const Icon(Icons.search_rounded, size: 20),
+                prefixIcon: Icon(Icons.search_rounded, size: 20),
               ),
             ),
           ),

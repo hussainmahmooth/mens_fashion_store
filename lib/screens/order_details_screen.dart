@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import '../data/mock_data.dart';
 import '../utils/app_colors.dart';
 import '../utils/app_text_styles.dart';
-import '../utils/app_constants.dart';
 import '../widgets/common_widgets.dart';
 
 /// MAHMOOTH Order Details Screen

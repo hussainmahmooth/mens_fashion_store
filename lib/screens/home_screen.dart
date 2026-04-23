@@ -5,7 +5,6 @@ import '../data/mock_data.dart';
 import '../models/category_model.dart';
 import '../utils/app_colors.dart';
 import '../utils/app_text_styles.dart';
-import '../utils/app_constants.dart';
 import '../widgets/common_widgets.dart';
 import '../widgets/product_card.dart';
 import 'product_listing_screen.dart';

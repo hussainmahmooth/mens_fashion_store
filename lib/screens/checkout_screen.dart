@@ -3,7 +3,6 @@ import 'package:provider/provider.dart';
 import '../providers/cart_provider.dart';
 import '../utils/app_colors.dart';
 import '../utils/app_text_styles.dart';
-import '../utils/app_constants.dart';
 import '../widgets/common_widgets.dart';
 
 /// MAHMOOTH Checkout Screen

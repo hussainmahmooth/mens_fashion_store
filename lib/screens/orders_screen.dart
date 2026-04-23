@@ -39,7 +39,7 @@ class OrdersScreen extends StatelessWidget {
           Container(
             width: 140,
             height: 140,
-            decoration: BoxDecoration(
+            decoration: const BoxDecoration(
               color: AppColors.surfaceContainerLow,
               shape: BoxShape.circle,
             ),
